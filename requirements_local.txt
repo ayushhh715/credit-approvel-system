@@ -1,0 +1,9 @@
+Django>=4.2
+djangorestframework
+python-dotenv
+pandas
+openpyxl
+requests
+celery
+dj-database-url
+python-dateutil
